@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4eee7">
+<title>A little something about us — 2026</title>
+<style>
+:root{--paper:#f4eee7;--ink:#302722;--muted:#786e66;--wine:#793c4b;--line:#ded3c9;--card:#fbf8f4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Times New Roman",serif;min-height:100vh}
+button{font:inherit}.screen{min-height:100svh;display:none;align-items:center;justify-content:center;padding:34px 22px calc(34px + env(safe-area-inset-bottom));}.screen.active{display:flex;animation:appear .65s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.wrap{width:min(100%,520px);margin:auto}.eyebrow{font:11px/1.4 Arial,sans-serif;letter-spacing:.19em;text-transform:uppercase;color:var(--wine)}
+h1{font-size:clamp(39px,10vw,62px);font-weight:400;line-height:1.02;letter-spacing:-.045em;margin:17px 0}
+h2{font-size:clamp(29px,7vw,43px);font-weight:400;line-height:1.1;margin:12px 0 18px;letter-spacing:-.03em}
+p{font-size:18px;line-height:1.65;color:#514740;margin:12px 0}
+.small{font:12px/1.5 Arial,sans-serif;color:var(--muted)}.rule{width:42px;height:1px;background:var(--wine);margin:24px 0}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{border:1px solid var(--wine);background:var(--wine);color:white;border-radius:999px;padding:14px 21px;font:13px Arial,sans-serif;letter-spacing:.02em;cursor:pointer;min-height:46px}
+.btn.secondary{background:transparent;color:var(--wine)}.btn:focus-visible{outline:3px solid #c59ba4;outline-offset:3px}
+.attention{animation:buttonWiggle 1.15s ease-in-out infinite;transform-origin:50% 80%}
+@keyframes buttonWiggle{0%,100%{transform:rotate(0) translateY(0)}15%{transform:rotate(-5deg) translateY(-2px)}30%{transform:rotate(5deg) translateY(-2px)}45%{transform:rotate(-4deg)}60%{transform:rotate(4deg)}75%{transform:rotate(-2deg)}90%{transform:rotate(2deg)}}
+#noDeal{position:relative;transition:left .22s ease,top .22s ease}
+@media(prefers-reduced-motion:reduce){.attention{animation:none}#noDeal{transition:none}}
+.note{background:var(--card);border:1px solid var(--line);padding:26px;border-radius:4px;box-shadow:0 12px 35px #3a2a1c0a}
+.topline{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:24px}
+.chapter{min-height:100svh;padding:18px 14px 24px;display:none;flex-direction:column;justify-content:center;align-items:center}
+.chapter.active{display:flex;animation:appear .5s ease both}
+.chapter-inner{width:min(100%,520px);margin:auto}
+.photo-frame{position:relative;width:100%;height:min(61svh,690px);min-height:330px;background:#ddd2c9;border-radius:4px;overflow:hidden;box-shadow:0 16px 48px #35261e20}
+.photo-frame img{width:100%;height:100%;object-fit:contain;background:#e9e0d8;display:block;opacity:1;transition:opacity .7s ease}
+.photo-frame img.fade{opacity:.15}
+.photo-count{position:absolute;right:12px;bottom:12px;background:#211b18a8;color:#fff;padding:7px 10px;border-radius:20px;font:11px Arial,sans-serif}
+.chapter-head{display:flex;align-items:center;justify-content:space-between;margin:0 2px 14px}
+.chapter-title{font-size:27px;margin:0;font-weight:400}
+.chapter-sub{font:12px Arial,sans-serif;color:var(--muted);margin-top:5px}
+.caption{font-size:16px;line-height:1.45;margin:16px 4px 12px;min-height:48px;color:#514740}
+.player{display:flex;align-items:center;gap:10px;background:#e9dfd6;border-radius:4px;padding:10px 12px;margin-top:12px}
+.play{width:39px;height:39px;border:0;border-radius:50%;background:var(--wine);color:white;cursor:pointer;font-size:15px;flex:none}
+.track{min-width:0;flex:1}.track strong{font:12px Arial,sans-serif;display:block}.track span{font:11px Arial,sans-serif;color:var(--muted)}
+.chapter-controls{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:13px}
+.progress{height:2px;background:#d8cbc1;margin-top:13px;overflow:hidden}.progress span{height:100%;display:block;background:var(--wine);width:0;transition:width .3s}
+.final{font-size:20px;line-height:1.7}.signature{font-size:23px;color:var(--wine);margin-top:25px}
+@media(min-width:700px){.chapter{padding:34px}.photo-frame{height:min(65svh,700px)}}
+</style>
+</head>
+<body>
+<section class="screen active" id="welcome"><div class="wrap">
+<div class="eyebrow">A LITTLE SOMETHING ABOUT US · 2026</div>
+<h1>365 days.<br>Countless memories.</h1>
+<div class="rule"></div>
+<p>Hey, Pokkiee.</p><p>Before we officially say goodbye to 2026, I have a tiny something for you.</p>
+<p>Nothing too serious. Well... almost nothing. :)</p>
+<div class="actions"><button class="btn attention" onclick="show('disclaimer')">Alright, show me →</button></div>
+<p class="small" style="margin-top:32px">Best enjoyed with the sound on. No pressure, though.</p>
+</div></section>
+
+<section class="screen" id="disclaimer"><div class="wrap note">
+<div class="eyebrow">A SMALL DISCLAIMER</div><h2>Before we get to the good part...</h2>
+<p>I know I haven't always been the most patient, sensible or easiest person to deal with.</p>
+<p>There might have been a few unnecessary arguments, occasional irritations, some questionable decisions, moments of being illogical, sometimes being too egoistic, and sometimes being hurtful along the way.</p>
+<p>And for all of that, I'm genuinely sorry. 😅💦</p>
+<p>I'm still a work in progress. Please don't cancel your subscription just yet. 🥲</p>
+<div class="actions"><button class="btn attention" onclick="show('request')">Hmm, continue... 🥺 →</button></div>
+</div></section>
+
+<section class="screen" id="request"><div class="wrap">
+<div class="eyebrow">ONE TINY REQUEST</div><h2>Could you do me a favour?</h2>
+<p>Could you please continue loving me, putting up with my nonsense and occasionally reminding me when I'm being an idiot?</p>
+<p>I'll try to make the job easier next year.</p><p>Deal? :)</p>
+<div class="actions" id="requestActions"><button class="btn" onclick="startChapters()">Deal. ❤️</button><button class="btn secondary" id="noDeal" onclick="handleNoDeal()">No deal 🙄</button></div>
+</div></section>
+
+<div id="chapterRoot"></div>
+
+<section class="screen" id="closing"><div class="wrap">
+<div class="eyebrow">BEFORE THE YEAR ENDS</div><h2>Just a little something I wanted to say.</h2>
+<p>Looking back, I'm just really grateful.</p>
+<p>Grateful for the time we spent together, the places we went, the things we laughed about and even the little moments that probably didn't seem particularly special at the time.</p>
+<p>Thank you for being part of my life.</p>
+<p>I know I haven't got everything right, and I know there's room for me to do better. I'm sorry for the times I may have hurt you or made things difficult.</p>
+<p>I hope the coming year brings us more patience, more understanding, more spontaneous plans and plenty of reasons to laugh.</p>
+<p>And hopefully, a slightly improved version of me.</p>
+<p>No big promises. Just a genuine effort.</p>
+<div class="actions"><button class="btn" onclick="show('final')">One last thing... →</button></div>
+</div></section>
+
+<section class="screen" id="final"><div class="wrap">
+<div class="eyebrow">HELLO, 2027</div><h1>Here's to us.</h1><div class="rule"></div>
+<p class="final">Thank you for being part of my favourite memories this year.</p>
+<p class="final">Here's to another year of figuring things out, making plans, changing those plans, laughing at silly things and creating more memories together.</p>
+<p class="final">Happy New Year, you. ❤️</p>
+<p class="signature">Still my favourite notification. :)</p>
+<p class="small" style="margin-top:35px">Made with a little thought, and quite a lot of affection.</p>
+</div></section>
+
+<audio id="audio" preload="metadata"></audio>
+<script>
+const chapters = [{"title": "Some memorable moments", "artist": "Musafir Cafe", "subtitle": "Our little journey.", "song": "song-1.mp3", "photos": ["photo-01.jpeg", "photo-05.webp", "photo-09.webp", "photo-13.webp", "photo-17.webp", "photo-21.webp", "photo-25.webp"]}, {"title": "The fun bits", "artist": "The Revolutionaries", "subtitle": "The fun, the madness and everything in between.", "song": "song-2.mp3", "photos": ["photo-02.webp", "photo-06.webp", "photo-10.webp", "photo-14.webp", "photo-18.webp", "photo-22.webp", "photo-26.webp"]}, {"title": "Little things, big memories", "artist": "Ikkis", "subtitle": "The moments that made the year special.", "song": "song-3.mp3", "photos": ["photo-03.webp", "photo-07.webp", "photo-11.webp", "photo-15.webp", "photo-19.webp", "photo-23.webp"]}, {"title": "A little more of us", "artist": "Rito Riba", "subtitle": "And, somehow, there's always another memory to make.", "song": "song-4.mp3", "photos": ["photo-04.webp", "photo-08.webp", "photo-12.webp", "photo-16.webp", "photo-20.webp", "photo-24.webp"]}];
+let current=0, photoIndex=0, timer=null, currentPhotos=[], playing=false, noDealAttempts=0;
+const root=document.getElementById('chapterRoot'), audio=document.getElementById('audio');
+function show(id){document.querySelectorAll('.screen,.chapter').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
+function build(){
+  root.innerHTML=chapters.map((c,i)=>`<section class="chapter" id="chapter-${i}"><div class="chapter-inner">
+    <div class="chapter-head"><div><div class="eyebrow">A FEW MOMENTS FROM OUR 2026</div><h2 class="chapter-title">${c.title}</h2><div class="chapter-sub">${c.subtitle}</div></div></div>
+    <div class="photo-frame"><img id="photo-${i}" alt="A memory together" src="assets/${c.photos[0]}"><div class="photo-count" id="count-${i}">01 / ${String(c.photos.length).padStart(2,'0')}</div></div>
+    <p class="caption" id="caption-${i}">${["Some days were planned. Some just happened.","A little bit of chaos, a lot of good memories.","The simplest moments are often the ones we remember.","And somehow, there's always another memory to make."][i]}</p>
+    <div class="player"><button class="play" id="play-${i}" onclick="toggleAudio()" aria-label="Play or pause music">Ⅱ</button><div class="track"><strong>${c.title}</strong><span>A little soundtrack for this memory</span></div><button class="btn secondary" style="padding:10px 13px;min-height:38px" onclick="toggleMute()" id="mute-${i}">Sound on</button></div>
+    <div class="progress"><span id="bar-${i}"></span></div>
+    <div class="chapter-controls"><button class="btn secondary" onclick="previousChapter()" ${i===0?'style="visibility:hidden"':''}>← Back</button><span class="small">A few moments at a time</span><button class="btn" onclick="nextChapter()">${i===3?'Finish →':'Next chapter →'}</button></div>
+  </div></section>`).join('');
+}
+function handleNoDeal(){
+  const button=document.getElementById('noDeal');
+  noDealAttempts++;
+  if(noDealAttempts<=3){
+    button.textContent='Try again 😏';
+    const parent=document.getElementById('requestActions');
+    const maxX=Math.max(0,Math.min(95,parent.clientWidth-button.offsetWidth));
+    button.style.position='relative';
+    button.style.left=Math.round(Math.random()*maxX-maxX/2)+'px';
+    button.style.top=Math.round(Math.random()*70-35)+'px';
+    return;
+  }
+  if(noDealAttempts===4){
+    button.textContent="I'll allow it 🙄";
+    button.style.left='0px';
+    button.style.top='0px';
+    return;
+  }
+  startChapters();
+}
+function startChapters(){build();openChapter(0)}
+function openChapter(i){
+  clearInterval(timer);current=i;photoIndex=0;
+  document.querySelectorAll('.screen,.chapter').forEach(x=>x.classList.remove('active'));
+  const el=document.getElementById('chapter-'+i);el.classList.add('active');window.scrollTo(0,0);
+  const c=chapters[i];currentPhotos=c.photos;
+  const img=document.getElementById('photo-'+i);img.src='assets/'+currentPhotos[0];
+  document.getElementById('count-'+i).textContent='01 / '+String(currentPhotos.length).padStart(2,'0');
+  audio.pause();audio.src='assets/'+c.song;audio.currentTime=0;audio.muted=false;
+  document.getElementById('mute-'+i).textContent='Sound on';
+  audio.onloadedmetadata=()=>{
+    audio.currentTime=Math.min(40,Math.max(0,audio.duration-1));
+    audio.play().then(()=>{playing=true;updatePlay()}).catch(()=>{playing=false;updatePlay()});
+  };
+  audio.load();
+  timer=setInterval(nextPhoto,9000);audio.ontimeupdate=updateProgress;
+  audio.onended=()=>{if(current<3)openChapter(current+1);else finishChapters()};
+}
+function nextPhoto(){
+ const i=current,c=chapters[i];photoIndex=(photoIndex+1)%c.photos.length;
+ const img=document.getElementById('photo-'+i);img.classList.add('fade');
+ setTimeout(()=>{img.src='assets/'+c.photos[photoIndex];img.onload=()=>img.classList.remove('fade');},280);
+ document.getElementById('count-'+i).textContent=String(photoIndex+1).padStart(2,'0')+' / '+String(c.photos.length).padStart(2,'0');
+}
+function toggleAudio(){if(audio.paused){audio.play().then(()=>{playing=true;updatePlay()}).catch(()=>{});}else{audio.pause();playing=false;updatePlay()}}
+function updatePlay(){const b=document.getElementById('play-'+current);if(b)b.textContent=audio.paused?'▶':'Ⅱ'}
+function toggleMute(){audio.muted=!audio.muted;document.getElementById('mute-'+current).textContent=audio.muted?'Sound off':'Sound on'}
+function updateProgress(){const c=chapters[current];const bar=document.getElementById('bar-'+current);if(bar&&audio.duration)bar.style.width=(audio.currentTime/audio.duration*100)+'%';}
+function nextChapter(){if(current<3)openChapter(current+1);else finishChapters()}
+function previousChapter(){if(current>0)openChapter(current-1);else show('request')}
+function finishChapters(){clearInterval(timer);audio.pause();show('closing')}
+build();
+</script>
+</body></html>
